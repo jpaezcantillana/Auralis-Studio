@@ -1,0 +1,32 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 669ecc1cab12101c9bb53c2c23da63c2179ec4a134e9d640acaed921e63a2f1e
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: x64-windows
+Multi-Arch: same
+Abi: cc32a56b2f9fec5b8ca50342864cc066f16cc5c674cfc0213042dddb6b2eb095
+Status: install ok installed
+
+Package: gcem
+Version: 1.18.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 59a4f715454b23267a4cc5e7f101f566d944a7e7f48613fbdeb4c1bb973dc26c
+Description: A C++ compile-time math library using generalized constant expressions
+Status: install ok installed
+
+Package: fluidsynth
+Version: 2.6.3
+Depends: gcem, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: ecad0cad64daaf6cba9f4bed41a29517890e72acae56d06abab21e4d4a2ef16d
+Description: FluidSynth reads and handles MIDI events from the MIDI input device. It is the software analogue of a MIDI synthesizer. FluidSynth can also play midifiles using a Soundfont.
+Status: install ok installed
+
